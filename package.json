@@ -1,0 +1,18 @@
+{
+  "name": "vesper",
+  "version": "1.0.0",
+  "description": "An interactive celestial music box & harmonic gravity observatory.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "author": "Aureus <352399345+wormier-aureus-6e@users.noreply.github.com>",
+  "homepage": "https://wormier-aureus-6e.github.io/vesper/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wormier-aureus-6e/vesper.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "python3 -m http.server 8080"
+  }
+}

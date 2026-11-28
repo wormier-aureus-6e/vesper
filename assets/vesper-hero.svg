@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Vesper — Harmonic Gravity and Light-String Observatory">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#131b33" />
+      <stop offset="55%" stop-color="#0b1020" />
+      <stop offset="100%" stop-color="#060810" />
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4d2" stop-opacity="1" />
+      <stop offset="30%" stop-color="#f6c763" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#f6c763" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e3faff" stop-opacity="1" />
+      <stop offset="32%" stop-color="#6dd6f5" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6dd6f5" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ribbonGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f6c763" stop-opacity="0" />
+      <stop offset="35%" stop-color="#f6c763" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#ffe7a8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#70d8f8" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="ribbonCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70d8f8" stop-opacity="0.1" />
+      <stop offset="45%" stop-color="#70d8f8" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#f6c763" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="stringGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#70d8f8" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#ffe8b0" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#70d8f8" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="20" fill="url(#sky)" />
+
+  <!-- Subtle architectural astrolabe grid -->
+  <g stroke="#f6c763" stroke-opacity="0.09" fill="none">
+    <circle cx="420" cy="210" r="145" />
+    <circle cx="420" cy="210" r="95" stroke-dasharray="4 6" />
+    <circle cx="780" cy="210" r="145" />
+    <circle cx="780" cy="210" r="95" stroke-dasharray="4 6" />
+    <line x1="80" y1="210" x2="1120" y2="210" stroke-opacity="0.06" />
+  </g>
+
+  <!-- Flowing figure-eight gravitational ribbons -->
+  <path d="M 190 155 C 310 55, 510 85, 600 210 C 690 335, 890 365, 1010 265"
+        fill="none" stroke="url(#ribbonGold)" stroke-width="2.4" />
+  <path d="M 1010 155 C 890 55, 690 85, 600 210 C 510 335, 310 365, 190 265"
+        fill="none" stroke="url(#ribbonCyan)" stroke-width="2.2" />
+  <path d="M 240 210 C 330 110, 490 120, 600 210 C 710 300, 870 310, 960 210"
+        fill="none" stroke="#f6c763" stroke-opacity="0.28" stroke-width="1.2" />
+
+  <!-- Vertical plucked chime strings -->
+  <g stroke="url(#stringGrad)" stroke-linecap="round">
+    <line x1="600" y1="54" x2="600" y2="152" stroke-width="1.6" />
+    <path d="M 600 162 Q 613 210 600 258" fill="none" stroke-width="2.2" />
+    <line x1="600" y1="268" x2="600" y2="366" stroke-width="1.6" />
+    <line x1="305" y1="115" x2="305" y2="305" stroke-width="1.3" opacity="0.65" />
+    <line x1="895" y1="115" x2="895" y2="305" stroke-width="1.3" opacity="0.65" />
+  </g>
+
+  <!-- Pluck resonance ripples -->
+  <circle cx="600" cy="210" r="24" fill="none" stroke="#ffe7a8" stroke-opacity="0.7" stroke-width="1.5" />
+  <circle cx="600" cy="210" r="46" fill="none" stroke="#70d8f8" stroke-opacity="0.32" stroke-width="1.2" />
+
+  <!-- Twin gravity wells -->
+  <circle cx="420" cy="210" r="46" fill="url(#goldGlow)" />
+  <circle cx="420" cy="210" r="6" fill="#fff5d6" />
+  <circle cx="780" cy="210" r="44" fill="url(#cyanGlow)" />
+  <circle cx="780" cy="210" r="5.5" fill="#e5fbff" />
+
+  <!-- Tiny starlight motes -->
+  <g fill="#fff2cc">
+    <circle cx="150" cy="86" r="1.4" opacity="0.55" />
+    <circle cx="240" cy="340" r="1.1" opacity="0.45" />
+    <circle cx="515" cy="72" r="1.6" opacity="0.7" />
+    <circle cx="685" cy="345" r="1.5" opacity="0.65" />
+    <circle cx="965" cy="94" r="1.3" opacity="0.5" />
+    <circle cx="1055" cy="322" r="1.6" opacity="0.6" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="600" y="388" text-anchor="middle" fill="#f5e7c2" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" letter-spacing="10">
+    VESPER · HARMONIC GRAVITY OBSERVATORY
+  </text>
+</svg>
